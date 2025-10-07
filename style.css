@@ -1,0 +1,138 @@
+body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ padding: 0;
+ background-color: lightpink;
+ color: #333;
+ line-height: 1.6;
+}
+
+.sassy img{
+top: 0;
+  left: 0;
+  width: 100px;
+  height: auto;
+  margin: 10px;
+  z-index: 1000;
+  border-radius: 50px;
+}
+
+
+.container {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 20px;
+}
+
+#likes{
+
+ background-color: whitesmoke;
+ font-size: 23;
+ justify-content: space-around;
+ padding: 50px 0;
+ text-align: center;
+}
+
+#likes h2 {
+ margin-bottom: 10px;
+ text-align: left;
+}
+
+#likes img {
+ width: 200px;
+ height: 200px;
+}
+
+.about p {
+ text-align: center;
+ padding: 50px 0;
+
+}
+
+
+
+
+
+
+#me {
+ background-color: #f9f9f9;
+ padding: 50px 0;
+ text-align: center;
+}
+
+#me h1 {
+ font-size: 3em;
+ margin-bottom: 10px;
+ font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  animation: move-heading 5s infinite;
+}
+
+@keyframes move-heading {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+  100% {
+    transform: translateX(0);
+}
+}
+
+#me p {
+ font-size: 1.2em;
+ color: #777;
+}
+
+#me img {
+ width: 200px;
+ height: 200px;
+ border-radius: 50%;
+ object-fit: cover;
+ margin-top: 20px;
+}
+
+/* Skills Section */
+#skills {
+ padding: 50px 0;
+ font-size: 23;
+}
+
+#skills .container {
+ display: flex;
+ justify-content: space-around;
+}
+
+#skills .container {
+ text-align: center;
+}
+
+#skills h3 {
+ margin-bottom: 10px;
+ 
+ 
+}
+
+#skills p {
+ color: black;
+ font-size: 23;
+}
+
+/* Footer */
+footer {
+ background-color: #f9f9f9;
+ padding: 20px 0;
+ text-align: center;
+}
+
+footer .social-icons {
+ margin-bottom: 10px;
+}
+
+footer a {
+ color: #555;
+ margin: 0 10px;
+ font-size: 1.2em;
+}
